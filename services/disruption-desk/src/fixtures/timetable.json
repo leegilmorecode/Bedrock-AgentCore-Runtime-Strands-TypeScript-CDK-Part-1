@@ -1,0 +1,103 @@
+{
+  "patterns": [
+    {
+      "headcodePrefix": "1A",
+      "firstSeq": 1,
+      "seqStep": 2,
+      "direction": "up",
+      "firstStart": "05:30",
+      "lastStart": "17:30",
+      "everyMinutes": 60,
+      "calls": {
+        "EDB": 0,
+        "NCL": 90,
+        "YRK": 150,
+        "DON": 172,
+        "RET": 186,
+        "NNG": 200,
+        "BKJ": 208,
+        "GRA": 212,
+        "PBO": 236,
+        "KGX": 290
+      }
+    },
+    {
+      "headcodePrefix": "1S",
+      "firstSeq": 2,
+      "seqStep": 2,
+      "direction": "down",
+      "firstStart": "07:00",
+      "lastStart": "20:00",
+      "everyMinutes": 60,
+      "calls": {
+        "KGX": 0,
+        "PBO": 48,
+        "GRA": 68,
+        "BKJ": 72,
+        "NNG": 80,
+        "RET": 94,
+        "DON": 108,
+        "YRK": 128,
+        "NCL": 190
+      }
+    },
+    {
+      "headcodePrefix": "1E",
+      "firstSeq": 10,
+      "seqStep": 2,
+      "direction": "up",
+      "firstStart": "06:15",
+      "lastStart": "20:15",
+      "everyMinutes": 60,
+      "calls": {
+        "LDS": 0,
+        "DON": 32,
+        "RET": 46,
+        "NNG": 60,
+        "BKJ": 68,
+        "GRA": 72,
+        "PBO": 94,
+        "KGX": 140
+      }
+    },
+    {
+      "headcodePrefix": "1D",
+      "firstSeq": 3,
+      "seqStep": 2,
+      "direction": "down",
+      "firstStart": "07:35",
+      "lastStart": "21:35",
+      "everyMinutes": 60,
+      "calls": {
+        "KGX": 0,
+        "PBO": 46,
+        "GRA": 66,
+        "BKJ": 70,
+        "NNG": 78,
+        "RET": 92,
+        "DON": 106,
+        "LDS": 138
+      }
+    },
+    {
+      "headcodePrefix": "2C",
+      "firstSeq": 21,
+      "seqStep": 2,
+      "direction": "down",
+      "firstStart": "06:24",
+      "lastStart": "22:24",
+      "everyMinutes": 60,
+      "calls": { "GRA": 0, "NOT": 35 }
+    },
+    {
+      "headcodePrefix": "2G",
+      "firstSeq": 40,
+      "seqStep": 2,
+      "direction": "up",
+      "firstStart": "06:50",
+      "lastStart": "22:50",
+      "everyMinutes": 60,
+      "calls": { "NOT": 0, "GRA": 35 }
+    }
+  ]
+}

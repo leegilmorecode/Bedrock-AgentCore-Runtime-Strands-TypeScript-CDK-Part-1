@@ -1,0 +1,8 @@
+packages:
+  - packages/*
+  - services/*
+  - console
+  - infra
+
+allowBuilds:
+  esbuild: true

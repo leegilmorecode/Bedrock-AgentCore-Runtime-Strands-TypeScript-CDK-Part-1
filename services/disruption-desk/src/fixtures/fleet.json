@@ -1,0 +1,68 @@
+{
+  "units": [
+    {
+      "unit": "802 114",
+      "unitClass": "802",
+      "location": "Doncaster Carr",
+      "locationCode": "DON",
+      "state": "stabled",
+      "availableInMinutes": 60
+    },
+    {
+      "unit": "801 109",
+      "unitClass": "801",
+      "location": "Peterborough sidings",
+      "locationCode": "PBO",
+      "state": "stabled",
+      "availableInMinutes": 20
+    },
+    {
+      "unit": "801 226",
+      "unitClass": "801",
+      "location": "Bounds Green",
+      "locationCode": "KGX",
+      "state": "stabled",
+      "availableInMinutes": 30
+    },
+    {
+      "unit": "801 230",
+      "unitClass": "801",
+      "location": "Neville Hill",
+      "locationCode": "LDS",
+      "state": "stabled",
+      "availableInMinutes": 45
+    },
+    {
+      "unit": "802 105",
+      "unitClass": "802",
+      "location": "Heaton",
+      "locationCode": "NCL",
+      "state": "stabled",
+      "availableInMinutes": 25
+    },
+    {
+      "unit": "170 503",
+      "unitClass": "170",
+      "location": "Nottingham Eastcroft",
+      "locationCode": "NOT",
+      "state": "stabled",
+      "availableInMinutes": 15
+    },
+    {
+      "unit": "158 856",
+      "unitClass": "158",
+      "location": "Grantham",
+      "locationCode": "GRA",
+      "state": "maintenance",
+      "availableInMinutes": null
+    },
+    {
+      "unit": "802 211",
+      "unitClass": "802",
+      "location": "York",
+      "locationCode": "YRK",
+      "state": "in-service",
+      "availableInMinutes": null
+    }
+  ]
+}

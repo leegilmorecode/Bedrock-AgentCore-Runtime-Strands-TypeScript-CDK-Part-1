@@ -1,0 +1,35 @@
+{
+  "name": "gilmore-rail",
+  "version": "0.1.0",
+  "private": true,
+  "description": "GilmoreRAIL Disruption Desk - part 1: a Strands agent on Amazon Bedrock AgentCore Runtime, streamed to a Vite console through a Lambda Web Function, built with the AWS CDK",
+  "packageManager": "pnpm@12.31.0",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "test": "pnpm -r test",
+    "typecheck": "pnpm -r typecheck",
+    "lint": "biome lint .",
+    "format": "biome format --write .",
+    "check": "biome check .",
+    "check:fix": "biome check --write .",
+    "build:console": "pnpm --filter console build",
+    "synth:develop": "pnpm build:console && pnpm --filter infra synth:develop",
+    "deploy:develop": "pnpm build:console && pnpm --filter infra deploy:develop",
+    "remove:develop": "pnpm --filter infra remove:develop",
+    "deploy": "pnpm build:console && pnpm --filter infra deploy",
+    "remove": "pnpm --filter infra remove",
+    "dev:agent": "pnpm --filter disruption-desk dev:agent",
+    "dev:bff": "pnpm --filter disruption-desk dev:bff",
+    "dev:console": "pnpm --filter console dev",
+    "smoke": "tsx scripts/smoke-test.mts"
+  },
+  "devDependencies": {
+    "@biomejs/biome": "2.6.12",
+    "@types/node": "^24.19.4",
+    "tsx": "^4.23.15",
+    "typescript": "^7.0.2",
+    "vitest": "^5.1.2"
+  }
+}

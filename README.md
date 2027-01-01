@@ -10,7 +10,7 @@ In this article, we will cover how to host a Strands TypeScript agent on Amazon 
 
 > Note: This is a learning example. The console and the `/v1` API are not authenticated, so anyone with the CloudFront URL can run the agent and spend model tokens. Remove the stack when you are done.
 
-You can find the associated article here: (link to follow)
+You can find the associated article here: https://medium.com/@leejamesgilmore/bedrock-agentcore-runtime-your-first-strands-agent-in-typescript-with-the-aws-cdk-06e728674111
 
 This is part 1 of 9 in the GilmoreRAIL series. Next: [Part 2, Bedrock AgentCore Gateway](https://github.com/leegilmorecode/Bedrock-AgentCore-Gateway-REST-APIs-to-MCP-Tools-Part-2).
 
